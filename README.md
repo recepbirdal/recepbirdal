@@ -8,7 +8,7 @@ Comfortable working with PostgreSQL and MongoDB in production environments.
 
 ---
 
-### Languages
+<h3 align="center">Languages</h3>
 <p align="center">
 <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
@@ -19,7 +19,7 @@ Comfortable working with PostgreSQL and MongoDB in production environments.
 
 ---
 
-### Frameworks / Libraries
+<h3 align="center">Frameworks / Libraries</h3>
 <p align="center">
 <img src="https://img.shields.io/badge/Next-000000?style=for-the-badge&logo=next.js"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
@@ -34,7 +34,7 @@ Comfortable working with PostgreSQL and MongoDB in production environments.
 
 ---
 
-### Databases
+<h3 align="center">Databases</h3>
 <p align="center">
 <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb"/>
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql"/>
