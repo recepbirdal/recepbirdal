@@ -22,7 +22,7 @@ Comfortable working with PostgreSQL and MongoDB in production environments.
 
 <h3 align="center">Frameworks / Libraries</h3>
 <p align="center">
-<img src="https://img.shields.io/badge/ASP.NET-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/.NET-6C33A3?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/Next-000000?style=for-the-badge&logo=next.js"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react"/>
